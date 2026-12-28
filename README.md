@@ -1,6 +1,6 @@
 # Caderno de Estudos com IA
 
-App de terminal para guardar anotações de estudo. Em breve, com IA para resumir e gerar perguntas.
+App de anotações de estudo com IA
 
 ## Como rodar
 ```bash
