@@ -1,6 +1,6 @@
 # Caderno de Estudos com IA
 
-App de terminal param anotações de estudo. App de anotações de estudo com IA
+App de terminal para anotações de estudo com IA
 
 ## Como rodar
 ```bash
